@@ -45,7 +45,7 @@ Bachelor thesis *"Recent Approaches to Data Visualisation in Virtual Reality"* �
 
 ## 📫 Reach Me
 - 📧 **8281o29196@gmail.com**
-- 🌐 Portfolio: [joelt006.github.io/Portfolio-site](https://joelt006.github.io/Portfolio-site/)
+- 🌐 Portfolio: joelt006.dev
 - 💼 Open to junior/graduate developer roles in Slovakia
 
 ---
